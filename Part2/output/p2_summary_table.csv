@@ -1,0 +1,5 @@
+Hypothesis,P per attempt,Attempts on early Earth,Expected successes,Source
+"RNA World (L=40, binds ATP)",1.59e-15,1.00e+42,1.60e+27,Sassanfar & Szostak 1993
+"RNA World (L=45, QT45 copies RNA)",4.15e-22,7.94e+41,3.30e+20,Gianni et al. 2026
+"RNA World (L=93, class I ligase)",1.04e-39,1.86e+41,1.93e+02,Ekland et al. 1995
+Metabolism-First,2.50e-43,4.01e+42,1.00e+00,Kauffman 1993

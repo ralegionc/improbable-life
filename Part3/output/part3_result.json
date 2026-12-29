@@ -1,0 +1,58 @@
+{
+  "section2_fixed_windows": {
+    "with_lambda": -124.02667117149001,
+    "without_lambda": -6.32770116715399
+  },
+  "same_rules_one_at_a_time": {
+    "without_lambda": -4.784552942272185,
+    "lambda_flat": -122.55410402089392
+  },
+  "same_rules_together": {
+    "without_lambda": -4.22357759599972,
+    "lambda_flat": -114.94837908813776
+  },
+  "priors": {
+    "Wide, even in log (Section 1)": {
+      "no_lambda": -4.223269278543862,
+      "lambda_log": -5.612349874721299,
+      "lambda_flat": -114.93607445528268
+    },
+    "Within a factor of 10, even in log": {
+      "no_lambda": -1.7928718887160313,
+      "lambda_log": -3.1465154427339908,
+      "lambda_flat": -115.15975995258715
+    },
+    "Between 0 and 10 times ours, flat": {
+      "no_lambda": -2.196563370423521,
+      "lambda_log": -3.4273205768042807,
+      "lambda_flat": -114.49391564545675
+    },
+    "Wide, even in log, strict rules": {
+      "no_lambda": -6.780615068142121,
+      "lambda_log": -8.208053474853092,
+      "lambda_flat": -121.65927575574935
+    }
+  },
+  "ranges": {
+    "no_lambda": {
+      "p5": -5.2685832279764995,
+      "median": -4.544126512087195,
+      "p95": -3.9454992131300557
+    },
+    "lambda_log": {
+      "p5": -6.318782463282788,
+      "median": -5.376501167457235,
+      "p95": -4.690424052902456
+    },
+    "lambda_flat_low_ceiling": {
+      "p5": -58.12153578827094,
+      "median": -55.174761573428825,
+      "p95": -52.59398867341385
+    },
+    "lambda_flat_high_ceiling": {
+      "p5": -120.12153578827095,
+      "median": -117.17476157342881,
+      "p95": -114.59398867341383
+    }
+  }
+}

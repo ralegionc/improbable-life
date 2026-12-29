@@ -1,0 +1,5 @@
+notebook
+numpy>=2
+pandas
+matplotlib
+scipy

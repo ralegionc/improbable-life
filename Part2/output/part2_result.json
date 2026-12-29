@@ -1,0 +1,56 @@
+{
+  "central_log10_expected_rna_QT45": 20.518041176180287,
+  "central_log10_expected_metabolism": 0.0005425290922938695,
+  "rna_fraction_by_hydrolysis_ratio": {
+    "1e-5 to 1e-3": 1.0,
+    "1e-3 to 1e-2": 0.8961959654178674,
+    "1e-2 to 1e-1": 0.27858648238004213,
+    "1e-1 to 1e12": 0.004958933829226716
+  },
+  "rna_fraction_by_concentrating_factor": {
+    "1 to 100": 0.20322502717719532,
+    "100 to 10,000": 0.45239729092699227,
+    "10,000 to 1,000,000": 0.6911319567237091
+  },
+  "rna_fraction_by_length": {
+    "40 to 59": 0.6232781807808297,
+    "60 to 99": 0.5204522511609125,
+    "100 to 149": 0.4214957741986924,
+    "150 to 200": 0.3543703141311569
+  },
+  "qt45_share_of_scenarios": 0.63056,
+  "qt45_log10_expected_by_concentrating_factor": {
+    "1e+00": -83.42015104060695,
+    "1e+02": -1.0770773332799486,
+    "1e+03": 20.51804117618029,
+    "1e+04": 26.246512419353706,
+    "1e+06": 26.629929721487137
+  },
+  "metabolism_fraction_by_loop_size": {
+    "2": 0.9998491325119436,
+    "3": 0.8644665012406948,
+    "4": 0.48142043751872937,
+    "5": 0.22972632427801018,
+    "6": 0.0955626305840215
+  },
+  "monte_carlo": {
+    "RNA World": {
+      "log10_p_median": -55.33934030291394,
+      "log10_expected_median": -13.932785951047482,
+      "log10_expected_p5": -554.5983666413928,
+      "log10_expected_p95": 31.12827874874968,
+      "log10_expected_min": -1421.790422172139,
+      "fraction_expected_at_least_1": 0.44954,
+      "p_at_least_one_mean": 0.45063243039826034
+    },
+    "Metabolism-First": {
+      "log10_p_median": -41.01334857715194,
+      "log10_expected_median": 1.5500088895109734,
+      "log10_expected_p5": -30.332327185187985,
+      "log10_expected_p95": 22.295991679668685,
+      "log10_expected_min": -54.14279238088637,
+      "fraction_expected_at_least_1": 0.53419,
+      "p_at_least_one_mean": 0.5397131748717791
+    }
+  }
+}

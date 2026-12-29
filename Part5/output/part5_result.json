@@ -1,0 +1,361 @@
+{
+  "chance_alone": {
+    "habitable conditions": [
+      {
+        "How life starts": "Hopeful",
+        "Later steps": "Unknown",
+        "No other life: galaxy": 3.9992927413014753e-07,
+        "universe": 9.859676543759773e-305,
+        "No other complex cells: galaxy": 0.17779768912817978,
+        "universe ": 9.859676543759773e-305,
+        "No other minds: galaxy": 0.5882642792481689,
+        "universe  ": 0.0034948362595753095
+      },
+      {
+        "How life starts": "Hopeful",
+        "Later steps": "Not hard",
+        "No other life: galaxy": 5.2471515294091645e-06,
+        "universe": 9.85967654375977e-305,
+        "No other complex cells: galaxy": 2.141501013156531e-05,
+        "universe ": 9.85967654375977e-305,
+        "No other minds: galaxy": 9.381614674667353e-05,
+        "universe  ": 9.85967654375977e-305
+      },
+      {
+        "How life starts": "Middling",
+        "Later steps": "Unknown",
+        "No other life: galaxy": 0.0007385494437622014,
+        "universe": 9.85967654375977e-305,
+        "No other complex cells: galaxy": 0.21686060314562916,
+        "universe ": 1.551094936474514e-06,
+        "No other minds: galaxy": 0.6334075857745768,
+        "universe  ": 0.007217728046579068
+      },
+      {
+        "How life starts": "Middling",
+        "Later steps": "Not hard",
+        "No other life: galaxy": 0.0005725378761867363,
+        "universe": 9.85967654375977e-305,
+        "No other complex cells: galaxy": 0.0008455441196987994,
+        "universe ": 9.85967654375977e-305,
+        "No other minds: galaxy": 0.0018812184782429628,
+        "universe  ": 9.85967654375977e-305
+      },
+      {
+        "How life starts": "Open",
+        "Later steps": "Unknown",
+        "No other life: galaxy": 0.5008782136819309,
+        "universe": 0.12366184870686772,
+        "No other complex cells: galaxy": 0.6440648134945888,
+        "universe ": 0.23595881815727224,
+        "No other minds: galaxy": 0.8412409747823846,
+        "universe  ": 0.3878724509365226
+      },
+      {
+        "How life starts": "Open",
+        "Later steps": "Not hard",
+        "No other life: galaxy": 0.48104204613072826,
+        "universe": 0.11731947895265729,
+        "No other complex cells: galaxy": 0.4884867944559581,
+        "universe ": 0.12458791868880724,
+        "No other minds: galaxy": 0.5047266959819904,
+        "universe  ": 0.14032114288467765
+      },
+      {
+        "How life starts": "Very open",
+        "Later steps": "Unknown",
+        "No other life: galaxy": 0.262579339234705,
+        "universe": 0.2124054891250912,
+        "No other complex cells: galaxy": 0.37807259875902854,
+        "universe ": 0.2270019207157157,
+        "No other minds: galaxy": 0.6738916265076124,
+        "universe  ": 0.24825232477279288
+      },
+      {
+        "How life starts": "Very open",
+        "Later steps": "Not hard",
+        "No other life: galaxy": 0.2416725830615192,
+        "universe": 0.19581219699541777,
+        "No other complex cells: galaxy": 0.2426242195981932,
+        "universe ": 0.19661557847080305,
+        "No other minds: galaxy": 0.24447583828585967,
+        "universe  ": 0.1983794421287887
+      }
+    ],
+    "temperate rocky worlds": [
+      {
+        "How life starts": "Hopeful",
+        "Later steps": "Unknown",
+        "No other life: galaxy": 9.859676543759773e-305,
+        "universe": 9.859676543759773e-305,
+        "No other complex cells: galaxy": 0.0038018146416198477,
+        "universe ": 9.859676543759773e-305,
+        "No other minds: galaxy": 0.2533250743327359,
+        "universe  ": 1.8266682999338012e-10
+      },
+      {
+        "How life starts": "Hopeful",
+        "Later steps": "Not hard",
+        "No other life: galaxy": 9.85967654375977e-305,
+        "universe": 9.85967654375977e-305,
+        "No other complex cells: galaxy": 9.85967654375977e-305,
+        "universe ": 9.85967654375977e-305,
+        "No other minds: galaxy": 9.85967654375977e-305,
+        "universe  ": 9.85967654375977e-305
+      },
+      {
+        "How life starts": "Middling",
+        "Later steps": "Unknown",
+        "No other life: galaxy": 4.4334297526893265e-06,
+        "universe": 9.85967654375977e-305,
+        "No other complex cells: galaxy": 0.008792077703919484,
+        "universe ": 9.85967654375977e-305,
+        "No other minds: galaxy": 0.2923083554459084,
+        "universe  ": 8.209393503164142e-05
+      },
+      {
+        "How life starts": "Middling",
+        "Later steps": "Not hard",
+        "No other life: galaxy": 9.272283299855244e-18,
+        "universe": 9.85967654375977e-305,
+        "No other complex cells: galaxy": 2.574459141561718e-07,
+        "universe ": 9.85967654375977e-305,
+        "No other minds: galaxy": 1.2358640722857057e-05,
+        "universe  ": 9.85967654375977e-305
+      },
+      {
+        "How life starts": "Open",
+        "Later steps": "Unknown",
+        "No other life: galaxy": 0.3752149845453657,
+        "universe": 0.008029481880934218,
+        "No other complex cells: galaxy": 0.4869336102321941,
+        "universe ": 0.11216744198920382,
+        "No other minds: galaxy": 0.6789338903393731,
+        "universe  ": 0.2641326012824287
+      },
+      {
+        "How life starts": "Open",
+        "Later steps": "Not hard",
+        "No other life: galaxy": 0.35911826546423364,
+        "universe": 0.007326336328468662,
+        "No other complex cells: galaxy": 0.3667060886234294,
+        "universe ": 0.011940197008808376,
+        "No other minds: galaxy": 0.3821284041192587,
+        "universe  ": 0.023408799113242867
+      },
+      {
+        "How life starts": "Very open",
+        "Later steps": "Unknown",
+        "No other life: galaxy": 0.24567328524059498,
+        "universe": 0.19621410878622325,
+        "No other complex cells: galaxy": 0.26104614057463643,
+        "universe ": 0.21062811552960145,
+        "No other minds: galaxy": 0.4332335715679338,
+        "universe  ": 0.23054692579391575
+      },
+      {
+        "How life starts": "Very open",
+        "Later steps": "Not hard",
+        "No other life: galaxy": 0.22604019821355772,
+        "universe": 0.18130714887855057,
+        "No other complex cells: galaxy": 0.22699733444628936,
+        "universe ": 0.1822739015561679,
+        "No other minds: galaxy": 0.22910747989095387,
+        "universe  ": 0.18428766672378363
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "How life starts": "Hopeful",
+      "Question": "no other life, galaxy",
+      "before": 4.959059106924601e-07,
+      "after": 3.9992927413014753e-07,
+      "after, someone must exist": 3.937803732026457e-07
+    },
+    {
+      "How life starts": "Hopeful",
+      "Question": "no other minds, galaxy",
+      "before": 0.49198945347059964,
+      "after": 0.5882642792481689,
+      "after, someone must exist": 0.5868202837942755
+    },
+    {
+      "How life starts": "Middling",
+      "Question": "no other life, galaxy",
+      "before": 0.0008310663281040754,
+      "after": 0.0007385494437622014,
+      "after, someone must exist": 0.0005775197528560929
+    },
+    {
+      "How life starts": "Middling",
+      "Question": "no other minds, galaxy",
+      "before": 0.5140658711910013,
+      "after": 0.6334075857745768,
+      "after, someone must exist": 0.6307423847284575
+    },
+    {
+      "How life starts": "Open",
+      "Question": "no other life, galaxy",
+      "before": 0.5898098825919879,
+      "after": 0.5008782136819309,
+      "after, someone must exist": 0.21098126444657647
+    },
+    {
+      "How life starts": "Open",
+      "Question": "no other minds, galaxy",
+      "before": 0.8448525993554157,
+      "after": 0.8412409747823846,
+      "after, someone must exist": 0.7406438813930964
+    },
+    {
+      "How life starts": "Very open",
+      "Question": "no other life, galaxy",
+      "before": 0.44733048729970526,
+      "after": 0.262579339234705,
+      "after, someone must exist": 0.023306776157756486
+    },
+    {
+      "How life starts": "Very open",
+      "Question": "no other minds, galaxy",
+      "before": 0.7033190284488904,
+      "after": 0.6738916265076124,
+      "after, someone must exist": 0.5661996914140177
+    }
+  ],
+  "silence": [
+    {
+      "How life starts": "Hopeful",
+      "Later steps": "Unknown",
+      "silence ignored": 0.5882642792481689,
+      "v = 1 in 10,000": 0.664072983440837,
+      "v = 1 in 100": 0.7772046407932299
+    },
+    {
+      "How life starts": "Hopeful",
+      "Later steps": "Not hard",
+      "silence ignored": 9.381614674667353e-05,
+      "v = 1 in 10,000": 0.0010261994509734853,
+      "v = 1 in 100": 0.013748218833370048
+    },
+    {
+      "How life starts": "Middling",
+      "Later steps": "Unknown",
+      "silence ignored": 0.6334075857745768,
+      "v = 1 in 10,000": 0.6949996127555966,
+      "v = 1 in 100": 0.7999133660266863
+    },
+    {
+      "How life starts": "Middling",
+      "Later steps": "Not hard",
+      "silence ignored": 0.0018812184782429628,
+      "v = 1 in 10,000": 0.012373998061881135,
+      "v = 1 in 100": 0.0964885004035191
+    },
+    {
+      "How life starts": "Open",
+      "Later steps": "Unknown",
+      "silence ignored": 0.8412409747823846,
+      "v = 1 in 10,000": 0.8765532158445706,
+      "v = 1 in 100": 0.9233568433755778
+    },
+    {
+      "How life starts": "Open",
+      "Later steps": "Not hard",
+      "silence ignored": 0.5047266959819904,
+      "v = 1 in 10,000": 0.7826407063706946,
+      "v = 1 in 100": 0.8864639766689832
+    },
+    {
+      "How life starts": "Very open",
+      "Later steps": "Unknown",
+      "silence ignored": 0.6738916265076124,
+      "v = 1 in 10,000": 0.7433807700193804,
+      "v = 1 in 100": 0.8377430429179555
+    },
+    {
+      "How life starts": "Very open",
+      "Later steps": "Not hard",
+      "silence ignored": 0.24447583828585967,
+      "v = 1 in 10,000": 0.8561488652676771,
+      "v = 1 in 100": 0.9648876013280239
+    }
+  ],
+  "what_if_no_life_beyond_find": {
+    "Today": [
+      0.5008782136819309,
+      0.12366184870686772
+    ],
+    "Separate life on Mars": [
+      5.973423834478695e-08,
+      8.151900859571652e-19
+    ],
+    "Life on 1 of 10 planets": [
+      7.176874570169559e-05,
+      8.28736728415659e-16
+    ],
+    "No life on 1,000 planets": [
+      0.8137924604483823,
+      0.20095751524733124
+    ]
+  },
+  "expected_living_planets_milky_way_log10": {
+    "Hopeful": {
+      "p5": 4.059942938493195,
+      "median": 6.185358166879291,
+      "p95": 7.766560959630293
+    },
+    "Middling": {
+      "p5": 3.6343140691243905,
+      "median": 5.9349110553868885,
+      "p95": 7.570500729096879
+    },
+    "Open": {
+      "p5": -13.557580206663431,
+      "median": -0.2833155621579979,
+      "p95": 7.2592269379659955
+    },
+    "Very open": {
+      "p5": -62.343280690585395,
+      "median": 5.877130113832258,
+      "p95": 7.716860060120225
+    }
+  },
+  "earth_twins_only": {
+    "Hopeful": 0.025949314940573107,
+    "Middling": 0.04662983808453949,
+    "Open": 0.6233591559260565,
+    "Very open": 0.28421056021192986
+  },
+  "later_step_lower_limit": {
+    "Hopeful": {
+      "1e-3": 0.012900203783441285,
+      "1e-6": 0.2628280148662869,
+      "1e-9": 0.5868271901601125,
+      "1e-15": 0.8373001421521274
+    },
+    "Open": {
+      "1e-3": 0.5648099258210173,
+      "1e-6": 0.7031240046296406,
+      "1e-9": 0.8375358185840652,
+      "1e-15": 0.9368709244298022
+    }
+  },
+  "life_lower_limit": {
+    "Milky Way": {
+      "1e-11": 0.20450169538798896,
+      "1e-15": 0.34573449052721034,
+      "1e-22": 0.5041095778031185,
+      "1e-30": 0.6110507343371694,
+      "1e-40": 0.6930860391046052
+    },
+    "observable universe": {
+      "1e-11": 9.859676543759769e-305,
+      "1e-15": 1.3039207725728805e-05,
+      "1e-22": 0.12354713965597793,
+      "1e-30": 0.31252948902598565,
+      "1e-40": 0.4575274562806848
+    }
+  },
+  "published_checks_reproduced": "7 of 8"
+}

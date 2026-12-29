@@ -1,0 +1,46 @@
+{
+  "first_pass": {
+    "log10_p_habitable": -11.06257364731815,
+    "log10_p_range_width_x0.5": -6.8387218850123705,
+    "log10_p_range_width_x2": -15.879053577941852,
+    "log10_p_floor_1e-9": -11.467161221750196,
+    "log10_p_floor_1e-2": -10.199069976969113,
+    "log10_p_without_moon": -10.539979995152263,
+    "expected_planets_milky_way": 0.8658174862588479
+  },
+  "method_test": {
+    "hot_jupiter_predicted": 0.04721297022349194,
+    "hot_jupiter_measured": 0.0057,
+    "hot_jupiter_ratio": 8.282977232191568,
+    "groups_within_x3": 4,
+    "groups": 9,
+    "typical_error_per_guess": 4.042791338712957
+  },
+  "log10_planets_per_star": {
+    "Temperate rocky world": {
+      "p5": -1.7321367434778874,
+      "median": -1.2278898369200295,
+      "p95": -0.6606758012179372,
+      "central": -1.2404435687940811
+    },
+    "Habitable conditions": {
+      "p5": -6.588806452958108,
+      "median": -4.875890261718899,
+      "p95": -3.467887922396568,
+      "central": -4.3955826602213675
+    },
+    "Earth twin": {
+      "p5": -10.300372998653943,
+      "median": -8.415086914800616,
+      "p95": -6.733489152413505,
+      "central": -7.785963494258824
+    }
+  },
+  "linking_factor_median": 35.747039848362355,
+  "linking_factor_without_assumed_links": 12.489587552635848,
+  "share_of_spread_from_guesses": {
+    "Temperate rocky world": 0.0013030091582314314,
+    "Habitable conditions": 0.8110817138406443,
+    "Earth twin": 0.7502365554331987
+  }
+}

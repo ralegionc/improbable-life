@@ -1,0 +1,9 @@
+Check,Published,Recomputed,Difference,Reproduced
+"Spiegel & Turner, Hypothetical: easy/rare odds",300.0,299.99999955149997,-0.0%,yes
+"Spiegel & Turner, Conservative: easy/rare odds",1.1,1.1249999999437499,+2.3%,yes
+"Spiegel & Turner, Optimistic: easy/rare odds",15.0,14.999999979000002,-0.0%,yes
+Spiegel & Turner: chance rate < 1 per Gyr,0.12,0.0912372887072914,-24.0%,NO
+"Kipping, disputed early evidence: fast/slow odds",8.73,8.728974639207678,-0.0%,yes
+"Kipping, accepted fossils: fast/slow odds",2.83,2.827911218365501,-0.1%,yes
+Sandberg: chance of fewer than 1 civilisation,0.52,0.5207385,+0.1%,yes
+Sandberg: chance of fewer than 10^-10,0.38,0.3931435,+3.5%,yes

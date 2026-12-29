@@ -1,0 +1,22 @@
+Parameter,Full range,Viable window,Distribution,Marginal P(viable),Source
+Galactic Habitable Zone (kpc from center),0.0 – 15.0 kpc,6.5 – 9.5 kpc,exp_disk,0.1702,Lineweaver et al. 2004; disk profile: Bland-Hawthorn & Gerhard 2016
+Stellar Age (Gyr),0.1 – 13.0 Gyr,4.0 – 11.0 Gyr,uniform,0.5424,Lineweaver 2001
+Stellar Mass (M☉),0.08 – 8.0 M☉,0.5 – 1.5 M☉,kroupa,0.1838,Kasting et al. 1993; Ward & Brownlee 2000; IMF: Kroupa 2001
+Stellar Metallicity ([Fe/H]),-2.5 – 0.5 dex,-0.5 – 0.3 dex,normal:-0.16:0.20,0.9446,Fischer & Valenti 2005; distribution: Nordström et al. 2004 (stars within 40 pc)
+Stellar Flare Rate (major flares/yr),1e-06 – 500.0 yr⁻¹,0.0 – 10.0 yr⁻¹,loguniform,0.8045,Segura et al. 2010
+Jupiter Analog (cold giant present),0 – 1 yes/no,1 – 1 yes/no,bernoulli:0.062,0.0616,Wetherill 1994; frequency 6.2%: Wittenmyer et al. 2016
+"Binary Companion (separation, AU; single = none)",1.0 – 1000.0 AU,200.0 – inf AU,binary:0.54,0.6477,Quintana & Lissauer 2006; single fraction 54%: Raghavan et al. 2010
+"Orbital Distance (AU, Sun-equivalent flux)",0.1 – 10.0 AU,0.95 – 1.67 AU,loguniform,0.1221,Kasting et al. 1993
+Orbital Eccentricity,0.0 – 0.9 ,0.0 – 0.2 ,uniform,0.2226,Williams & Pollard 2002
+Planet Mass (M⊕),0.01 – 20.0 M⊕,0.3 – 5.0 M⊕,loguniform,0.3692,Valencia et al. 2007; Noack & Breuer 2014
+Axial Tilt (degrees),0.0 – 90.0 °,10.0 – 45.0 °,uniform,0.3887,Laskar et al. 1993; Waltham 2014
+"Axial Tilt Stability (variation over Gyr, °)",0.0 – 60.0 °,0.0 – 10.0 °,uniform,0.1665,Laskar et al. 1993
+Rotation Period (hours),1.0 – 5000.0 hr,10.0 – 100.0 hr,loguniform,0.2698,Del Genio & Zhou 1996
+Large Moon Mass (fraction of planet mass),0.0 – 0.05 ,0.005 – 0.02 ,uniform,0.3002,Laskar et al. 1993; Earth/Moon ratio ~0.012
+Plate Tectonics Activity (index 0–1),0.0 – 1.0 ,0.3 – 1.0 ,uniform,0.7010,Ward & Brownlee 2000; Stern 2018
+Magnetic Field Strength (relative to Earth),1e-06 – 20.0 B/B⊕,0.1 – 10.0 B/B⊕,loguniform,0.2745,Grießmeier et al. 2005
+Volcanic Outgassing Rate (relative to Earth),1e-06 – 50.0 V/V⊕,0.1 – 10.0 V/V⊕,loguniform,0.2599,Sleep & Zahnle 2001
+"Surface Water Fraction (0=dry, 1=ocean world)",0.0 – 1.0 ,0.1 – 0.9 ,uniform,0.7997,Abbot & Tziperman 2009
+Atmospheric Pressure (bar),1e-06 – 100.0 bar,0.1 – 10.0 bar,loguniform,0.2494,Kasting & Catling 2003
+Impact Rate (relative to early Earth),0.01 – 1000.0 I/I⊕,0.1 – 10.0 I/I⊕,loguniform,0.4006,Zahnle et al. 2007
+Supernova Rate within 8 pc (per Gyr),0.0 – 50.0 Gyr⁻¹,0.0 – 4.0 Gyr⁻¹,uniform,0.0801,Gehrels et al. 2003; Lineweaver 2004
