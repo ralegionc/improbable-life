@@ -1,0 +1,141 @@
+Search,Setting,Value,Range,Mars wins
+Mars,find,0.03,Hopeful,0.3539496527777778
+Mars,find,0.3,Hopeful,0.48420621141975306
+Mars,find,0.6,Hopeful,0.5469955632716049
+Mars,find,0.9,Hopeful,0.6097366898148148
+Mars,carried,0,Hopeful,0.5666956018518519
+Mars,carried,0.1,Hopeful,0.5540123456790124
+Mars,carried,0.5,Hopeful,0.4931761188271605
+Mars,carried,0.9,Hopeful,0.38100405092592593
+Mars,tell,0.1,Hopeful,0.47567033179012347
+Mars,tell,0.5,Hopeful,0.4959731867283951
+Mars,tell,0.9,Hopeful,0.5098620756172839
+Mars,tell,1,Hopeful,0.5133825231481481
+Mars,false,0,Hopeful,0.5019350405092593
+Mars,false,0.01,Hopeful,0.49931278935185186
+Mars,false,0.05,Hopeful,0.49491825810185186
+Mars,years,0.1,Hopeful,0.5055157696759259
+Mars,years,0.5,Hopeful,0.4979926215277778
+Mars,years,1,Hopeful,0.49265769675925924
+Survey,n,10,Hopeful,0.5869502314814815
+Survey,n,25,Hopeful,0.5330584490740741
+Survey,n,100,Hopeful,0.4665798611111111
+Survey,n,1000,Hopeful,0.40829957561728397
+Survey,good,0.00025,Hopeful,0.9763274016203703
+Survey,good,0.1,Hopeful,0.4329969618055556
+Survey,good,1,Hopeful,0.08684172453703703
+Survey,miss,0,Hopeful,0.4192708333333333
+Survey,miss,0.2,Hopeful,0.43448591820987653
+Survey,miss,0.5,Hopeful,0.478539737654321
+Survey,miss,0.9,Hopeful,0.6625916280864198
+Survey,false,0.0,Hopeful,0.35257523148148145
+Survey,false,0.01,Hopeful,0.4185836226851852
+Survey,false,0.1,Hopeful,0.4848090277777778
+Survey,false,"(0, 0.1)",Hopeful,0.48046875
+Survey,false,"(0, 0.5)",Hopeful,0.5964626736111112
+Survey,false,"(0, 1)",Hopeful,0.6594328703703703
+Mars,find,0.03,Middling,0.3150077160493827
+Mars,find,0.3,Middling,0.40128279320987653
+Mars,find,0.6,Middling,0.4436969521604938
+Mars,find,0.9,Middling,0.47313850308641975
+Mars,carried,0,Middling,0.4572241512345679
+Mars,carried,0.1,Middling,0.443335262345679
+Mars,carried,0.5,Middling,0.4001977237654321
+Mars,carried,0.9,Middling,0.3323688271604938
+Mars,tell,0.1,Middling,0.38003954475308643
+Mars,tell,0.5,Middling,0.4055989583333333
+Mars,tell,0.9,Middling,0.4222125771604938
+Mars,tell,1,Middling,0.42527488425925924
+Mars,false,0,Middling,0.41176576967592593
+Mars,false,0.01,Middling,0.4085828993055556
+Mars,false,0.05,Middling,0.40449580439814814
+Mars,years,0.1,Middling,0.3539496527777778
+Mars,years,0.5,Middling,0.4217484085648148
+Mars,years,1,Middling,0.44914641203703703
+Survey,n,10,Middling,0.4754533179012346
+Survey,n,25,Middling,0.43328028549382713
+Survey,n,100,Middling,0.38739390432098764
+Survey,n,1000,Middling,0.33699845679012347
+Survey,good,0.00025,Middling,0.9441731770833334
+Survey,good,0.1,Middling,0.2509223090277778
+Survey,good,1,Middling,0.029748987268518517
+Survey,miss,0,Middling,0.3465470679012346
+Survey,miss,0.2,Middling,0.3590133101851852
+Survey,miss,0.5,Middling,0.38850308641975306
+Survey,miss,0.9,Middling,0.5390625
+Survey,false,0.0,Middling,0.24265769675925927
+Survey,false,0.01,Middling,0.35554108796296297
+Survey,false,0.1,Middling,0.40737123842592593
+Survey,false,"(0, 0.1)",Middling,0.39818431712962965
+Survey,false,"(0, 0.5)",Middling,0.4943214699074074
+Survey,false,"(0, 1)",Middling,0.5516131365740741
+Mars,find,0.03,Open,0.35146604938271603
+Mars,find,0.3,Open,0.48042052469135804
+Mars,find,0.6,Open,0.5369646990740741
+Mars,find,0.9,Open,0.5875289351851852
+Mars,carried,0,Open,0.5555555555555556
+Mars,carried,0.1,Open,0.5373987268518519
+Mars,carried,0.5,Open,0.4822048611111111
+Mars,carried,0.9,Open,0.3812210648148148
+Mars,tell,0.1,Open,0.45695891203703703
+Mars,tell,0.5,Open,0.4841338734567901
+Mars,tell,0.9,Open,0.5053047839506173
+Mars,tell,1,Open,0.5099826388888888
+Mars,false,0,Open,0.4933268229166667
+Mars,false,0.01,Open,0.48951099537037035
+Mars,false,0.05,Open,0.48444733796296297
+Mars,years,0.1,Open,0.4796549479166667
+Mars,years,0.5,Open,0.49215133101851855
+Mars,years,1,Open,0.4954788773148148
+Survey,n,10,Open,0.5692274305555556
+Survey,n,25,Open,0.5158420138888888
+Survey,n,100,Open,0.46043113425925924
+Survey,n,1000,Open,0.41087962962962965
+Survey,good,0.00025,Open,0.9676649305555556
+Survey,good,0.1,Open,0.41408058449074076
+Survey,good,1,Open,0.0855396412037037
+Survey,miss,0,Open,0.4078655478395062
+Survey,miss,0.2,Open,0.4279513888888889
+Survey,miss,0.5,Open,0.4738136574074074
+Survey,miss,0.9,Open,0.6467496141975309
+Survey,false,0.0,Open,0.3050491898148148
+Survey,false,0.01,Open,0.4010054976851852
+Survey,false,0.1,Open,0.47457320601851855
+Survey,false,"(0, 0.1)",Open,0.4695095486111111
+Survey,false,"(0, 0.5)",Open,0.6038049768518519
+Survey,false,"(0, 1)",Open,0.6806278935185185
+Mars,find,0.03,Very open,0.3441840277777778
+Mars,find,0.3,Very open,0.470679012345679
+Mars,find,0.6,Very open,0.5304783950617284
+Mars,find,0.9,Very open,0.5946180555555556
+Mars,carried,0,Very open,0.5541811342592593
+Mars,carried,0.1,Very open,0.5358314043209876
+Mars,carried,0.5,Very open,0.47945601851851855
+Mars,carried,0.9,Very open,0.37049093364197533
+Mars,tell,0.1,Very open,0.46103395061728397
+Mars,tell,0.5,Very open,0.4799382716049383
+Mars,tell,0.9,Very open,0.4976128472222222
+Mars,tell,1,Very open,0.5013744212962963
+Mars,false,0,Very open,0.4886429398148148
+Mars,false,0.01,Very open,0.4856589988425926
+Mars,false,0.05,Very open,0.48066767939814814
+Mars,years,0.1,Very open,0.4855143229166667
+Mars,years,0.5,Very open,0.48489945023148145
+Mars,years,1,Very open,0.4845558449074074
+Survey,n,10,Very open,0.5652970679012346
+Survey,n,25,Very open,0.5146846064814815
+Survey,n,100,Very open,0.4556568287037037
+Survey,n,1000,Very open,0.404320987654321
+Survey,good,0.00025,Very open,0.9710286458333334
+Survey,good,0.1,Very open,0.4040256076388889
+Survey,good,1,Very open,0.07991536458333333
+Survey,miss,0,Very open,0.4064911265432099
+Survey,miss,0.2,Very open,0.42623939043209874
+Survey,miss,0.5,Very open,0.46662808641975306
+Survey,miss,0.9,Very open,0.640600887345679
+Survey,false,0.0,Very open,0.32027633101851855
+Survey,false,0.01,Very open,0.40693721064814814
+Survey,false,0.1,Very open,0.4720775462962963
+Survey,false,"(0, 0.1)",Very open,0.46556712962962965
+Survey,false,"(0, 0.5)",Very open,0.5910011574074074
+Survey,false,"(0, 1)",Very open,0.6540798611111112

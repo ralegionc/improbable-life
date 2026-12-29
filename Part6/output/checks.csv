@@ -1,0 +1,14 @@
+Check,This notebook,Expected,Passed
+One perfect look at one planet (bits),0.2786524758900528,0.2786524795555183,yes
+A detector that never sees life (bits),1.4651229121119123e-15,0.0,yes
+A perfect yes-or-no test (bits),1.0,1.0,yes
+A perfect Mars test (bits),1.0,1.0,yes
+Lab work settling 20% (bits),0.160961217960377,0.16096404744368115,yes
+Lab work settling 50% (bits),0.4999698546454596,0.5,yes
+Lab work settling 90% (bits),1.6605047394138719,1.6609640474436813,yes
+"1,000 planets, scored a second way (bits)",1.406314451740738,1.4063144517407373,yes
+"Unknown false alarms, largest gap from brute force",3.255210224983873e-08,0.0,yes
+Kipping: planets needed when none shows life,9.0,9.0,yes
+"Kipping: planets needed, all alive, unknown false alarms",12366.0,12366.0,yes
+"  same formula against survey(), 200 planets",5.883003978856728,5.883006072499554,yes
+"Balbi & Grimaldi: chance of over 100,000 after one find",0.9656036653290663,0.95,yes

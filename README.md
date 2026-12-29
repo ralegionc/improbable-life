@@ -1,6 +1,6 @@
 # Improbable Life
 
-How unlikely is life, and are we alone? Five notebooks look at the planet, the chemistry and the constants of physics, put them together, and then ask how often life might actually start.
+How unlikely is life, and are we alone? Six notebooks look at the planet, the chemistry and the constants of physics, put them together, ask how often life might actually start, and work out which search would teach us the most.
 
 **The short answer:** places where life could exist look common, but life itself could still be extraordinarily rare. The middle estimate is about 3 million planets with habitable conditions in the Milky Way, and anywhere from 50,000 to 80 million is plausible. Nobody knows how often life starts on one.
 
@@ -15,7 +15,7 @@ These are ranges over choices nobody can settle yet, such as which planets count
 
 The last column assumes complex cells and intelligence might also be rare. If they are not, it falls to between 0% and 51%. It is the shakiest figure here: we had to choose how rare those steps could be, and other choices move one of its entries (59%) to anywhere from 1% to 84%.
 
-Finding just one separate origin of life, for example on Mars, would settle most of the first question.
+Finding just one separate origin of life, for example on Mars, would settle most of the first question. That is a long shot, though: Part 6 puts the chance of clearly finding one in Mars samples at about 2 to 10%, depending on the starting assumption and on several settings we chose.
 
 ![Chance that we are alone under different assumptions](Part5/output/p5_fig1_alone.png)
 
@@ -72,13 +72,24 @@ As a check, it recalculates eight figures from three published papers, and seven
 
 Life starting early on Earth turns out to be fairly weak evidence. Depending on the starting range, it raises the chance that life is common from 23% to 34%, or from 51% to 72%. Disputed older traces of life would push those to 52% and 87%.
 
+### Part 6: where should we look?
+
+This compares three searches by how much each would teach us, on average, about how often life starts: samples from Mars, a survey of distant planets, and lab chemistry. The [plan and five predictions](Part6/PLAN.md) were committed before the comparison was run. Three held and two failed.
+
+![Which search teaches the most](Part6/output/p6_fig1_searches.png)
+
+**Trusting the signal matters more than choosing the target.** If lifeless planets give false alarms at an unknown rate of up to 50%, Mars beats a 25-planet survey under all four starting ranges. If that rate is known to be 1%, the survey wins under all four. That second comparison was added after seeing the first results.
+
+Lab work would match Mars by settling about 3 to 13% of the puzzle, but nobody knows whether real experiments could do that.
+
 ### What the review changed
 
-Three AI reviewers that had not seen how it was built checked all five notebooks, and the main findings were recalculated before fixing them. The biggest corrections: RNA success fell from 80% to 45% and metabolism from 100% to 53%, and an exaggerated result for the cosmological constant was withdrawn. No human expert has reviewed this project.
+Three AI reviewers that had not seen how it was built checked Parts 1 to 5, and the main findings were recalculated before fixing them. The biggest corrections: RNA success fell from 80% to 45% and metabolism from 100% to 53%, and an exaggerated result for the cosmological constant was withdrawn. Part 6 came later and has not been through that review. No human expert has reviewed this project.
 
 ## Limits
 
 - **Part 5's answers depend mostly on its starting assumptions**, including lower limits that are partly our own choice. It treats every suitable planet alike and models only three steps.
+- **Part 6 rests on settings we chose**, and other choices can change the winner. Mars wins in 41 to 50% of all the combinations tried. Cost and mission risk are left out.
 - **The ranges cover known uncertainty only.** They cannot cover mistakes in the model.
 - **The method test covers planet sizes and orbits.** The same error is assumed for things like volcanism, which cannot be checked.
 - **Habitable-zone planet counts are partly extrapolated** beyond what the Kepler telescope detected well.
@@ -103,8 +114,9 @@ Run the notebooks in order, because later ones read results saved by earlier one
 3. `Part3/rare_earth_part3.ipynb`
 4. `Part4/rare_earth_part4.ipynb`
 5. `Part5/rare_earth_part5.ipynb`
+6. `Part6/rare_earth_part6.ipynb`
 
-The whole set takes a few minutes. There is no data to download, and the random seeds are fixed, so a re-run should give the same numbers. Figures and tables are saved in the `output` folder beside each notebook.
+Part 6 takes about three minutes, and the others a few minutes in total. There is no data to download, and the random seeds are fixed, so a re-run should give the same numbers. Figures and tables are saved in the `output` folder beside each notebook.
 
 ## Main sources
 
@@ -114,3 +126,4 @@ The whole set takes a few minutes. There is no data to download, and the random 
 - **Chemistry:** [Gianni et al. (2026)](https://doi.org/10.1126/science.adt2760); [Ekland et al. (1995)](https://doi.org/10.1126/science.7618102); [Sassanfar & Szostak (1993)](https://doi.org/10.1038/364550a0); Bartel & Szostak (1993); Kawamura & Ferris (1994); Kauffman (1993). Three were looked up through PubMed.
 - **Constants:** Adams (2019); Tegmark et al. (2006); Huang, Adams & Grohs (2019); Borsanyi et al. (2015); Weinberg (1987)
 - **Life and intelligence:** Spiegel & Turner (2012); [Sandberg, Drexler & Ord (2018)](https://arxiv.org/abs/1806.02404); [Kipping (2020)](https://arxiv.org/abs/2005.09008); [Mills et al. (2025)](https://arxiv.org/abs/2408.10293), abstract only
+- **Where to look:** [Chen & Kipping (2018)](https://arxiv.org/abs/1806.08033); [Balbi & Grimaldi (2020)](https://arxiv.org/abs/2008.07586); [Kite, Gaidos & Onstott (2018)](https://arxiv.org/abs/1802.09006); [Salih (2025)](https://doi.org/10.1063/5.0304836); [Kipping (2026)](https://arxiv.org/abs/2605.02969)

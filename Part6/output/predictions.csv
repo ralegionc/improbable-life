@@ -1,0 +1,6 @@
+Prediction,Result,Verdict
+1. No overall winner,"{'Hopeful': 'Mars', 'Middling': 'Mars', 'Open': 'Mars', 'Very open': 'Mars'}",FAILED
+2. Unknown false alarms leave under half,"Hopeful 4%, Middling 3%, Open 3%, Very open 4%",held
+3. Mars beats the survey when life may be rare,"Open: Mars, Very open: Mars",held
+"4. 100 to 1,000 planets adds under 25%",adds 64%,FAILED
+5. Lab break-even share under one half,13%,held
